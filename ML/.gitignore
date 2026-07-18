@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+csv_env/
+
+# IDE
+.vscode/
+.idea/
+
+# Models
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.keras
+
+# Data
+datasets/
+data/
+*.zip
+
+# Outputs
+reports/
+outputs/
+*.glb
+*.obj
+
+# Environment
+.env
